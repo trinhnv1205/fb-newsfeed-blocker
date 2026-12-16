@@ -2,8 +2,16 @@
   "manifest_version": 3,
   "default_locale": "en",
   "name": "__MSG_extName__",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "__MSG_extDesc__",
+  "data_collection_permissions": { "required": ["none"] },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "fb-newsfeed-blocker@trinhnv1205.github.io",
+      "strict_min_version": "121.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
   "minimum_chrome_version": "116",
   "permissions": ["storage"],
   "host_permissions": ["https://www.facebook.com/*", "https://facebook.com/*"],

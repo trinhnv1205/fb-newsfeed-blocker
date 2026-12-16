@@ -129,20 +129,24 @@ function ensureNotice(anchorEl) {
     notice.id = "fb-feed-blocker-notice";
     const quotes = localizedQuotes();
     const daySeed = Math.floor(Date.now() / 86400000) % quotes.length;
-    const escapeHtml = (s) =>
-      s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-    notice.innerHTML =
-      '<div class="fb-blocker-icon">🌿</div>' +
-      `<h2>${escapeHtml(t("noticeTitle", "News Feed blocked"))}</h2>` +
-      `<p class="fb-blocker-quote">${escapeHtml(quotes[daySeed])}</p>` +
-      `<button type="button" id="fb-blocker-show-once">${escapeHtml(t("showOnce", "Show feed this time"))}</button>`;
+    const icon = document.createElement("div");
+    icon.className = "fb-blocker-icon";
+    icon.textContent = "🌿";
+    const heading = document.createElement("h2");
+    heading.textContent = t("noticeTitle", "News Feed blocked");
+    const quote = document.createElement("p");
+    quote.className = "fb-blocker-quote";
+    quote.textContent = quotes[daySeed];
+    const button = document.createElement("button");
+    button.type = "button";
+    button.id = "fb-blocker-show-once";
+    button.textContent = t("showOnce", "Show feed this time");
+    button.addEventListener("click", () => {
+      tempShow = true;
+      apply();
+    });
+    notice.append(icon, heading, quote, button);
     anchorEl.parentElement.insertBefore(notice, anchorEl);
-    notice
-      .querySelector("#fb-blocker-show-once")
-      .addEventListener("click", () => {
-        tempShow = true;
-        apply();
-      });
   }
   notice.dataset.theme = detectDarkTheme() ? "dark" : "light";
 }
