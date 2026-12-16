@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Zablokujte spravodajský kanál Facebooku a zostaňte sústredení. Funguje iba na facebook.com, s prepínačom v kontextovej ponuke."
+  },
+  "popupDesc": {
+    "message": "Blokuje kanál Facebooku. Zmeny platia okamžite, bez opätovného načítania."
+  },
+  "blockFeed": {
+    "message": "Blokovať kanál noviniek"
+  },
+  "hideStories": {
+    "message": "Skryť aj Stories"
+  },
+  "hideSponsored": {
+    "message": "Skryť bočné reklamy"
+  },
+  "showNotice": {
+    "message": "Zobraziť náhradnú správu"
+  },
+  "openFacebook": {
+    "message": "Otvoriť Facebook"
+  },
+  "saved": {
+    "message": "Uložené"
+  },
+  "noticeTitle": {
+    "message": "Kanál správ je blokovaný"
+  },
+  "showOnce": {
+    "message": "Zobraziť kanál tentoraz"
+  },
+  "quote1": {
+    "message": "Váš kanál je prázdny. Späť k dôležitej práci!"
+  },
+  "quote2": {
+    "message": "Tu vás nič nové nevyžaduje pozornosť. Pokračujte!"
+  },
+  "quote3": {
+    "message": "Kanál je blokovaný. Tento čas má väčšiu cenu než pár príspevkov."
+  },
+  "quote4": {
+    "message": "Ticho je zlato. Kanál odpočíva; sústreďte sa na prácu."
+  }
+}

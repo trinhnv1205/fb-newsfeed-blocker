@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Bloquea el feed de noticias de Facebook para mantenerte concentrado. Solo funciona en facebook.com, con un interruptor en la ventana emergente."
+  },
+  "popupDesc": {
+    "message": "Bloquea el feed de Facebook. Los cambios se aplican al instante, sin recargar."
+  },
+  "blockFeed": {
+    "message": "Bloquear feed de noticias"
+  },
+  "hideStories": {
+    "message": "Ocultar también las historias"
+  },
+  "hideSponsored": {
+    "message": "Ocultar anuncios laterales"
+  },
+  "showNotice": {
+    "message": "Mostrar aviso de reemplazo"
+  },
+  "openFacebook": {
+    "message": "Abrir Facebook"
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "noticeTitle": {
+    "message": "Feed de noticias bloqueado"
+  },
+  "showOnce": {
+    "message": "Mostrar el feed esta vez"
+  },
+  "quote1": {
+    "message": "Tu feed está vacío. ¡Vuelve al trabajo importante!"
+  },
+  "quote2": {
+    "message": "No hay nada nuevo que necesite tu atención aquí. ¡Sigue así!"
+  },
+  "quote3": {
+    "message": "Feed bloqueado. Este tiempo vale más que unas cuantas publicaciones."
+  },
+  "quote4": {
+    "message": "El silencio es oro. El feed descansa; concéntrate en tu trabajo."
+  }
+}

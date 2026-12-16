@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blockiere den Facebook-Newsfeed, um konzentriert zu bleiben. Läuft nur auf facebook.com, mit Schalter im Popup."
+  },
+  "popupDesc": {
+    "message": "Blockiere den Facebook-Feed. Änderungen gelten sofort, ohne Neuladen."
+  },
+  "blockFeed": {
+    "message": "Newsfeed blockieren"
+  },
+  "hideStories": {
+    "message": "Auch Stories ausblenden"
+  },
+  "hideSponsored": {
+    "message": "Seitenwerbung ausblenden"
+  },
+  "showNotice": {
+    "message": "Ersatzhinweis anzeigen"
+  },
+  "openFacebook": {
+    "message": "Facebook öffnen"
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "noticeTitle": {
+    "message": "Newsfeed blockiert"
+  },
+  "showOnce": {
+    "message": "Feed diesmal anzeigen"
+  },
+  "quote1": {
+    "message": "Dein Feed ist leer. Weiter mit der wichtigen Arbeit!"
+  },
+  "quote2": {
+    "message": "Hier braucht nichts Neues deine Aufmerksamkeit. Bleib dran!"
+  },
+  "quote3": {
+    "message": "Newsfeed blockiert. Diese Zeit ist mehr wert als ein paar Beiträge."
+  },
+  "quote4": {
+    "message": "Stille ist Gold. Der Feed ruht — konzentriere dich auf deine Arbeit."
+  }
+}

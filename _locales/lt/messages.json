@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Užblokuokite „Facebook“ naujienų srautą, kad išliktumėte susikaupę. Veikia tik facebook.com, su jungikliu iššokančiajame lange."
+  },
+  "popupDesc": {
+    "message": "Blokuoja „Facebook“ srautą. Pakeitimai įsigalioja iš karto, be perkrovimo."
+  },
+  "blockFeed": {
+    "message": "Blokuoti naujienų srautą"
+  },
+  "hideStories": {
+    "message": "Slėpti ir istorijas"
+  },
+  "hideSponsored": {
+    "message": "Slėpti šoninius skelbimus"
+  },
+  "showNotice": {
+    "message": "Rodyti pakaitinį pranešimą"
+  },
+  "openFacebook": {
+    "message": "Atidaryti „Facebook“"
+  },
+  "saved": {
+    "message": "Išsaugota"
+  },
+  "noticeTitle": {
+    "message": "Naujienų srautas užblokuotas"
+  },
+  "showOnce": {
+    "message": "Rodyti srautą šį kartą"
+  },
+  "quote1": {
+    "message": "Jūsų srautas tuščias. Grįžkite prie svarbaus darbo!"
+  },
+  "quote2": {
+    "message": "Čia nieko naujo nereikia jūsų dėmesio. Tęskite!"
+  },
+  "quote3": {
+    "message": "Srautas užblokuotas. Šis laikas vertingesnis už kelis įrašus."
+  },
+  "quote4": {
+    "message": "Tyla yra auksas. Srautas ilsisi; susikaupkite ties darbu."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokuj aktualności na Facebooku, aby zachować koncentrację. Działa tylko na facebook.com, z przełącznikiem w wyskakującym oknie."
+  },
+  "popupDesc": {
+    "message": "Blokuje feed na Facebooku. Zmiany działają od razu, bez przeładowania."
+  },
+  "blockFeed": {
+    "message": "Blokuj aktualności"
+  },
+  "hideStories": {
+    "message": "Ukryj też relacje"
+  },
+  "hideSponsored": {
+    "message": "Ukryj reklamy z prawej strony"
+  },
+  "showNotice": {
+    "message": "Pokaż powiadomienie zastępcze"
+  },
+  "openFacebook": {
+    "message": "Otwórz Facebooka"
+  },
+  "saved": {
+    "message": "Zapisano"
+  },
+  "noticeTitle": {
+    "message": "Aktualności zablokowane"
+  },
+  "showOnce": {
+    "message": "Pokaż feed tym razem"
+  },
+  "quote1": {
+    "message": "Twój feed jest pusty. Wróć do ważnej pracy!"
+  },
+  "quote2": {
+    "message": "Nic nowego nie wymaga tu Twojej uwagi. Działaj dalej!"
+  },
+  "quote3": {
+    "message": "Feed zablokowany. Ten czas jest wart więcej niż kilka postów."
+  },
+  "quote4": {
+    "message": "Cisza jest złotem. Feed odpoczywa; skup się na pracy."
+  }
+}

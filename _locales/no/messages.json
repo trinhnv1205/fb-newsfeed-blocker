@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokker Facebook-feeden for å holde fokus. Fungerer kun på facebook.com, med en bryter i popupen."
+  },
+  "popupDesc": {
+    "message": "Blokkerer Facebook-feeden. Endringer gjelder umiddelbart, uten omlasting."
+  },
+  "blockFeed": {
+    "message": "Blokker nyhetsstrømmen"
+  },
+  "hideStories": {
+    "message": "Skjul også Stories"
+  },
+  "hideSponsored": {
+    "message": "Skjul sideannonser"
+  },
+  "showNotice": {
+    "message": "Vis erstatningsmelding"
+  },
+  "openFacebook": {
+    "message": "Åpne Facebook"
+  },
+  "saved": {
+    "message": "Lagret"
+  },
+  "noticeTitle": {
+    "message": "Nyhetsstrømmen er blokkert"
+  },
+  "showOnce": {
+    "message": "Vis strømmen denne gangen"
+  },
+  "quote1": {
+    "message": "Feeden din er tom. Tilbake til det viktige arbeidet!"
+  },
+  "quote2": {
+    "message": "Ingenting nytt trenger oppmerksomheten din her. Fortsett!"
+  },
+  "quote3": {
+    "message": "Strømmen er blokkert. Denne tiden er verdt mer enn noen få innlegg."
+  },
+  "quote4": {
+    "message": "Stillhet er gull. Strømmen hviler; fokuser på arbeidet ditt."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "মনোযোগ ধৰি ৰাখিবলৈ Facebook নিউজ ফিড ব্লক কৰক। কেৱল facebook.com-ত কাম কৰে, পপআপত এটা চুইচ আছে।"
+  },
+  "popupDesc": {
+    "message": "Facebook ফিড ব্লক কৰে। সালসলনি লগে লগে প্ৰযোজ্য, ৰিলোডৰ প্ৰয়োজন নাই।"
+  },
+  "blockFeed": {
+    "message": "নিউজ ফিড ব্লক কৰক"
+  },
+  "hideStories": {
+    "message": "ষ্টৰীও লুকুৱাওক"
+  },
+  "hideSponsored": {
+    "message": "পাৰ্শ্ব বিজ্ঞাপন লুকুৱাওক"
+  },
+  "showNotice": {
+    "message": "বিকল্প জাননী দেখুৱাওক"
+  },
+  "openFacebook": {
+    "message": "Facebook খোলক"
+  },
+  "saved": {
+    "message": "সংৰক্ষিত"
+  },
+  "noticeTitle": {
+    "message": "নিউজ ফিড ব্লক হৈছে"
+  },
+  "showOnce": {
+    "message": "এইবাৰ ফিডটো দেখুৱাওক"
+  },
+  "quote1": {
+    "message": "আপোনাৰ ফিড খালী। গুৰুত্বপূৰ্ণ কামলৈ উভতি যাওক!"
+  },
+  "quote2": {
+    "message": "ইয়াত নতুন একোৱেই আপোনাৰ মনোযোগ নিবিচাৰে। আগবাঢ়ক!"
+  },
+  "quote3": {
+    "message": "ফিডটো ব্লক হৈছে। এই সময় কেইটামান পোষ্টতকৈ বেছি মূল্যবান।"
+  },
+  "quote4": {
+    "message": "নীৰৱতা সোণ। ফিডটো জিৰণি লৈছে; কামত মনোযোগ দিয়ক।"
+  }
+}

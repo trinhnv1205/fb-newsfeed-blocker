@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "केंद्रित रहने के लिए Facebook न्यूज़ फ़ीड को ब्लॉक करें। यह केवल facebook.com पर काम करता है, पॉपअप में एक स्विच है।"
+  },
+  "popupDesc": {
+    "message": "Facebook फ़ीड ब्लॉक करता है। बदलाव तुरंत लागू होते हैं, रीलोड की ज़रूरत नहीं।"
+  },
+  "blockFeed": {
+    "message": "न्यूज़ फ़ीड ब्लॉक करें"
+  },
+  "hideStories": {
+    "message": "स्टोरीज़ भी छिपाएँ"
+  },
+  "hideSponsored": {
+    "message": "साइड विज्ञापन छिपाएँ"
+  },
+  "showNotice": {
+    "message": "स्थानापन्न सूचना दिखाएँ"
+  },
+  "openFacebook": {
+    "message": "Facebook खोलें"
+  },
+  "saved": {
+    "message": "सहेजा गया"
+  },
+  "noticeTitle": {
+    "message": "न्यूज़ फ़ीड ब्लॉक है"
+  },
+  "showOnce": {
+    "message": "इस बार फ़ीड दिखाएँ"
+  },
+  "quote1": {
+    "message": "आपकी फ़ीड खाली है। ज़रूरी काम पर लौटें!"
+  },
+  "quote2": {
+    "message": "यहाँ कुछ भी नया आपका ध्यान नहीं माँगता। आगे बढ़ें!"
+  },
+  "quote3": {
+    "message": "फ़ीड ब्लॉक है। यह समय कुछ पोस्ट से क़ीमती है।"
+  },
+  "quote4": {
+    "message": "शांति सोना है। फ़ीड आराम कर रही है; काम पर ध्यान दें।"
+  }
+}

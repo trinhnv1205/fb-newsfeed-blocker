@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Diqqətinizi qorumaq üçün Facebook xəbər lentini bloklayın. Yalnız facebook.com-da işləyir, pop-upda açar var."
+  },
+  "popupDesc": {
+    "message": "Facebook lentini bloklayır. Dəyişikliklər yenidən yükləmədən dərhal tətbiq olunur."
+  },
+  "blockFeed": {
+    "message": "Xəbər lentini blokla"
+  },
+  "hideStories": {
+    "message": "Hekayələri də gizlət"
+  },
+  "hideSponsored": {
+    "message": "Yan reklamları gizlət"
+  },
+  "showNotice": {
+    "message": "Əvəzedici bildirişi göstər"
+  },
+  "openFacebook": {
+    "message": "Facebooku aç"
+  },
+  "saved": {
+    "message": "Yadda saxlanıldı"
+  },
+  "noticeTitle": {
+    "message": "Xəbər lenti bloklandı"
+  },
+  "showOnce": {
+    "message": "Bu dəfə lenti göstər"
+  },
+  "quote1": {
+    "message": "Lentiniz boşdur. Vacib işə qayıdın!"
+  },
+  "quote2": {
+    "message": "Burada diqqətinizi tələb edən yeni heç nə yoxdur. Davam edin!"
+  },
+  "quote3": {
+    "message": "Lent bloklandı. Bu vaxt bir neçə paylaşımdan dəyərlidir."
+  },
+  "quote4": {
+    "message": "Sükut qızıldır. Lent dincəlir; işinizə fokuslanın."
+  }
+}

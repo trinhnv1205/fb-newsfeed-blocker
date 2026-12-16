@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Sekat suapan Facebook untuk kekal fokus. Hanya berfungsi di facebook.com, dengan suis dalam pop timbul."
+  },
+  "popupDesc": {
+    "message": "Menyekat suapan Facebook. Perubahan berkuat kuasa serta-merta, tanpa muat semula."
+  },
+  "blockFeed": {
+    "message": "Sekat suapan berita"
+  },
+  "hideStories": {
+    "message": "Sembunyikan juga Stories"
+  },
+  "hideSponsored": {
+    "message": "Sembunyikan iklan sisi"
+  },
+  "showNotice": {
+    "message": "Tunjukkan notis gantian"
+  },
+  "openFacebook": {
+    "message": "Buka Facebook"
+  },
+  "saved": {
+    "message": "Disimpan"
+  },
+  "noticeTitle": {
+    "message": "Suapan berita disekat"
+  },
+  "showOnce": {
+    "message": "Tunjukkan suapan kali ini"
+  },
+  "quote1": {
+    "message": "Suapan anda kosong. Kembali kepada kerja penting!"
+  },
+  "quote2": {
+    "message": "Tiada apa yang baharu memerlukan perhatian anda di sini. Teruskan!"
+  },
+  "quote3": {
+    "message": "Suapan disekat. Masa ini lebih berharga daripada beberapa siaran."
+  },
+  "quote4": {
+    "message": "Senyap itu emas. Suapan sedang berehat; tumpukan pada kerja anda."
+  }
+}

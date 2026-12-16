@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokir feed Facebook agar tetap fokus. Hanya berjalan di facebook.com, dengan sakelar di popup."
+  },
+  "popupDesc": {
+    "message": "Memblokir feed Facebook. Perubahan langsung berlaku, tanpa muat ulang."
+  },
+  "blockFeed": {
+    "message": "Blokir feed berita"
+  },
+  "hideStories": {
+    "message": "Sembunyikan juga Stories"
+  },
+  "hideSponsored": {
+    "message": "Sembunyikan iklan samping"
+  },
+  "showNotice": {
+    "message": "Tampilkan pemberitahuan pengganti"
+  },
+  "openFacebook": {
+    "message": "Buka Facebook"
+  },
+  "saved": {
+    "message": "Tersimpan"
+  },
+  "noticeTitle": {
+    "message": "Feed berita diblokir"
+  },
+  "showOnce": {
+    "message": "Tampilkan feed kali ini"
+  },
+  "quote1": {
+    "message": "Feed Anda kosong. Kembali ke pekerjaan penting!"
+  },
+  "quote2": {
+    "message": "Tidak ada yang baru yang butuh perhatian Anda di sini. Lanjutkan!"
+  },
+  "quote3": {
+    "message": "Feed diblokir. Waktu ini lebih berharga dari beberapa postingan."
+  },
+  "quote4": {
+    "message": "Keheningan adalah emas. Feed sedang istirahat; fokuslah pada pekerjaan."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "บล็อกฟีด Facebook เพื่อให้มีสมาธิ ทำงานเฉพาะบน facebook.com มีสวิตช์ในป๊อปอัป"
+  },
+  "popupDesc": {
+    "message": "บล็อกฟีด Facebook การเปลี่ยนแปลงมีผลทันที ไม่ต้องโหลดใหม่"
+  },
+  "blockFeed": {
+    "message": "บล็อกฟีดข่าว"
+  },
+  "hideStories": {
+    "message": "ซ่อน Stories ด้วย"
+  },
+  "hideSponsored": {
+    "message": "ซ่อนโฆษณาด้านข้าง"
+  },
+  "showNotice": {
+    "message": "แสดงข้อความทดแทน"
+  },
+  "openFacebook": {
+    "message": "เปิด Facebook"
+  },
+  "saved": {
+    "message": "บันทึกแล้ว"
+  },
+  "noticeTitle": {
+    "message": "ฟีดข่าวถูกบล็อก"
+  },
+  "showOnce": {
+    "message": "แสดงฟีดครั้งนี้"
+  },
+  "quote1": {
+    "message": "ฟีดของคุณว่างเปล่า กลับไปทำงานสำคัญกันเถอะ!"
+  },
+  "quote2": {
+    "message": "ไม่มีอะไรใหม่ที่ต้องการความสนใจของคุณที่นี่ ทำต่อไป!"
+  },
+  "quote3": {
+    "message": "ฟีดถูกบล็อก เวลานี้มีค่ามากกว่าไม่กี่โพสต์"
+  },
+  "quote4": {
+    "message": "ความเงียบคือทอง ฟีดกำลังพักผ่อน โฟกัสกับงานของคุณ"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "집중을 유지하려면 Facebook 뉴스 피드를 차단하세요. facebook.com에서만 작동하며 팝업에 스위치가 있습니다."
+  },
+  "popupDesc": {
+    "message": "Facebook 피드를 차단합니다. 변경 사항은 새로고침 없이 즉시 적용됩니다."
+  },
+  "blockFeed": {
+    "message": "뉴스 피드 차단"
+  },
+  "hideStories": {
+    "message": "스토리도 숨기기"
+  },
+  "hideSponsored": {
+    "message": "측면 광고 숨기기"
+  },
+  "showNotice": {
+    "message": "대체 안내 표시"
+  },
+  "openFacebook": {
+    "message": "Facebook 열기"
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "noticeTitle": {
+    "message": "뉴스 피드가 차단되었습니다"
+  },
+  "showOnce": {
+    "message": "이번에는 피드 표시"
+  },
+  "quote1": {
+    "message": "피드가 비어 있습니다. 중요한 일로 돌아가세요!"
+  },
+  "quote2": {
+    "message": "여기에 주의가 필요한 새 내용은 없습니다. 계속하세요!"
+  },
+  "quote3": {
+    "message": "피드가 차단되었습니다. 이 시간은 몇 개의 게시물보다 소중합니다."
+  },
+  "quote4": {
+    "message": "침묵은 금입니다. 피드는 쉬고 있습니다. 업무에 집중하세요."
+  }
+}

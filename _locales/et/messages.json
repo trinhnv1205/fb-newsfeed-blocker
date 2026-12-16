@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Pysy keskendunuduna – blokeeri Facebooki uudistevoog. Töötab ainult facebook.com-is, hüpikaknas lülitiga."
+  },
+  "popupDesc": {
+    "message": "Blokeerib Facebooki voo. Muudatused kehtivad kohe, ilma laadimiseta."
+  },
+  "blockFeed": {
+    "message": "Blokeeri uudistevoog"
+  },
+  "hideStories": {
+    "message": "Peida ka lood"
+  },
+  "hideSponsored": {
+    "message": "Peida külgreklaamid"
+  },
+  "showNotice": {
+    "message": "Kuva asendusmärkus"
+  },
+  "openFacebook": {
+    "message": "Ava Facebook"
+  },
+  "saved": {
+    "message": "Salvestatud"
+  },
+  "noticeTitle": {
+    "message": "Uudistevoog on blokeeritud"
+  },
+  "showOnce": {
+    "message": "Kuva voog seekord"
+  },
+  "quote1": {
+    "message": "Teie voog on tühi. Tagasi olulise töö juurde!"
+  },
+  "quote2": {
+    "message": "Siin ei vaja miski teie tähelepanu. Jätkake!"
+  },
+  "quote3": {
+    "message": "Voog on blokeeritud. See aeg on väärt rohkem kui paar postitust."
+  },
+  "quote4": {
+    "message": "Vaikus on kuld. Voog puhkab; keskenduge oma tööle."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokirajte Facebook feed da biste ostali fokusirani. Radi samo na facebook.com, sa prekidačem u iskačućem prozoru."
+  },
+  "popupDesc": {
+    "message": "Blokira Facebook feed. Promjene važe odmah, bez ponovnog učitavanja."
+  },
+  "blockFeed": {
+    "message": "Blokiraj vijesti"
+  },
+  "hideStories": {
+    "message": "Sakrij i priče"
+  },
+  "hideSponsored": {
+    "message": "Sakrij bočne oglase"
+  },
+  "showNotice": {
+    "message": "Prikaži zamjensku poruku"
+  },
+  "openFacebook": {
+    "message": "Otvori Facebook"
+  },
+  "saved": {
+    "message": "Sačuvano"
+  },
+  "noticeTitle": {
+    "message": "Feed vijesti je blokiran"
+  },
+  "showOnce": {
+    "message": "Prikaži feed ovaj put"
+  },
+  "quote1": {
+    "message": "Vaš feed je prazan. Nazad na važan posao!"
+  },
+  "quote2": {
+    "message": "Ovdje ništa novo ne traži vašu pažnju. Nastavite!"
+  },
+  "quote3": {
+    "message": "Feed je blokiran. Ovo vrijeme vrijedi više od nekoliko objava."
+  },
+  "quote4": {
+    "message": "Tišina je zlato. Feed odmara; fokusirajte se na posao."
+  }
+}

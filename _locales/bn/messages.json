@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "মনোযোগ ধরে রাখতে Facebook নিউজ ফিড ব্লক করুন। শুধু facebook.com-এ কাজ করে, পপআপে একটি সুইচ আছে।"
+  },
+  "popupDesc": {
+    "message": "Facebook ফিড ব্লক করে। পরিবর্তন সঙ্গে সঙ্গে কার্যকর হয়, রিলোড লাগে না।"
+  },
+  "blockFeed": {
+    "message": "নিউজ ফিড ব্লক করুন"
+  },
+  "hideStories": {
+    "message": "স্টোরিও লুকান"
+  },
+  "hideSponsored": {
+    "message": "পাশের বিজ্ঞাপন লুকান"
+  },
+  "showNotice": {
+    "message": "বিকল্প বিজ্ঞপ্তি দেখান"
+  },
+  "openFacebook": {
+    "message": "Facebook খুলুন"
+  },
+  "saved": {
+    "message": "সংরক্ষিত"
+  },
+  "noticeTitle": {
+    "message": "নিউজ ফিড ব্লক করা হয়েছে"
+  },
+  "showOnce": {
+    "message": "এবারের জন্য ফিড দেখান"
+  },
+  "quote1": {
+    "message": "আপনার ফিড খালি। গুরুত্বপূর্ণ কাজে ফিরুন!"
+  },
+  "quote2": {
+    "message": "এখানে নতুন কিছু আপনার মনোযোগ চায় না। এগিয়ে যান!"
+  },
+  "quote3": {
+    "message": "ফিড ব্লক করা। এই সময় কয়েকটি পোস্টের চেয়ে মূল্যবান।"
+  },
+  "quote4": {
+    "message": "নীরবতা সোনা। ফিড বিশ্রামে; কাজে মনোযোগ দিন।"
+  }
+}

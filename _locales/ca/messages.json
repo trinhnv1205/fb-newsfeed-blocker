@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Bloqueja el feed de Facebook per mantenir-te concentrat. Només funciona a facebook.com, amb un interruptor a la finestra emergent."
+  },
+  "popupDesc": {
+    "message": "Bloqueja el feed de Facebook. Els canvis s’apliquen a l’instant, sense tornar a carregar."
+  },
+  "blockFeed": {
+    "message": "Bloqueja el feed de notícies"
+  },
+  "hideStories": {
+    "message": "Oculta també les històries"
+  },
+  "hideSponsored": {
+    "message": "Oculta els anuncis laterals"
+  },
+  "showNotice": {
+    "message": "Mostra l’avís substitut"
+  },
+  "openFacebook": {
+    "message": "Obre el Facebook"
+  },
+  "saved": {
+    "message": "Desat"
+  },
+  "noticeTitle": {
+    "message": "El feed de notícies està bloquejat"
+  },
+  "showOnce": {
+    "message": "Mostra el feed aquesta vegada"
+  },
+  "quote1": {
+    "message": "El teu feed és buit. Torna a la feina important!"
+  },
+  "quote2": {
+    "message": "Res de nou necessita la teva atenció aquí. Continua!"
+  },
+  "quote3": {
+    "message": "El feed està bloquejat. Aquest temps val més que unes quantes publicacions."
+  },
+  "quote4": {
+    "message": "El silenci és or. El feed descansa; concentra’t en la feina."
+  }
+}

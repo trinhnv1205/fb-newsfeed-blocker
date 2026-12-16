@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "توجہ برقرار رکھنے کے لیے Facebook نیوز فیڈ بلاک کریں۔ یہ صرف facebook.com پر کام کرتا ہے، پاپ اپ میں ایک سوئچ ہے۔"
+  },
+  "popupDesc": {
+    "message": "Facebook فیڈ بلاک کرتا ہے۔ تبدیلیاں فوری لاگو ہوتی ہیں، ری لوڈ کی ضرورت نہیں۔"
+  },
+  "blockFeed": {
+    "message": "نیوز فیڈ بلاک کریں"
+  },
+  "hideStories": {
+    "message": "اسٹوریز بھی چھپائیں"
+  },
+  "hideSponsored": {
+    "message": "سائیڈ اشتہارات چھپائیں"
+  },
+  "showNotice": {
+    "message": "متبادل اطلاع دکھائیں"
+  },
+  "openFacebook": {
+    "message": "Facebook کھولیں"
+  },
+  "saved": {
+    "message": "محفوظ شدہ"
+  },
+  "noticeTitle": {
+    "message": "نیوز فیڈ بلاک ہے"
+  },
+  "showOnce": {
+    "message": "اس بار فیڈ دکھائیں"
+  },
+  "quote1": {
+    "message": "آپ کی فیڈ خالی ہے۔ اہم کام پر واپس جائیں!"
+  },
+  "quote2": {
+    "message": "یہاں کچھ نیا آپ کی توجہ نہیں چاہتا۔ آگے بڑھیں!"
+  },
+  "quote3": {
+    "message": "فیڈ بلاک ہے۔ یہ وقت چند پوسٹس سے قیمتی ہے۔"
+  },
+  "quote4": {
+    "message": "خاموشی سونا ہے۔ فیڈ آرام کر رہی ہے؛ کام پر توجہ دیں۔"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "חסמו את פיד החדשות של פייסבוק כדי להישאר מרוכזים. עובד רק ב-facebook.com, עם מתג בחלון הקופץ."
+  },
+  "popupDesc": {
+    "message": "חוסם את פיד פייסבוק. השינויים חלים מיד, בלי טעינה מחדש."
+  },
+  "blockFeed": {
+    "message": "חסימת פיד החדשות"
+  },
+  "hideStories": {
+    "message": "הסתרת סטוריז גם"
+  },
+  "hideSponsored": {
+    "message": "הסתרת מודעות צד"
+  },
+  "showNotice": {
+    "message": "הצגת הודעה חלופית"
+  },
+  "openFacebook": {
+    "message": "פתיחת פייסבוק"
+  },
+  "saved": {
+    "message": "נשמר"
+  },
+  "noticeTitle": {
+    "message": "פיד החדשות נחסם"
+  },
+  "showOnce": {
+    "message": "הצגת הפיד הפעם"
+  },
+  "quote1": {
+    "message": "הפיד שלך ריק. חזרה לעבודה החשובה!"
+  },
+  "quote2": {
+    "message": "אין כאן חדש שדורש את תשומת לבך. המשך!"
+  },
+  "quote3": {
+    "message": "הפיד נחסם. הזמן הזה שווה יותר מכמה פוסטים."
+  },
+  "quote4": {
+    "message": "שקט הוא זהב. הפיד נח; התרכז בעבודה."
+  }
+}

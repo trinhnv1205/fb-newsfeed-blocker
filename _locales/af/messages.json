@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokkeer die Facebook-feed om gefokus te bly. Werk slegs op facebook.com, met ’n skakelaar in die opspringvenster."
+  },
+  "popupDesc": {
+    "message": "Blokkeer die Facebook-feed. Veranderings geld onmiddellik, geen herlaai nodig nie."
+  },
+  "blockFeed": {
+    "message": "Blokkeer nuusfeed"
+  },
+  "hideStories": {
+    "message": "Versteek ook Stories"
+  },
+  "hideSponsored": {
+    "message": "Versteek kantadvertensies"
+  },
+  "showNotice": {
+    "message": "Wys plaasvervangerboodskap"
+  },
+  "openFacebook": {
+    "message": "Maak Facebook oop"
+  },
+  "saved": {
+    "message": "Gestoor"
+  },
+  "noticeTitle": {
+    "message": "Nuusfeed is geblokkeer"
+  },
+  "showOnce": {
+    "message": "Wys feed hierdie keer"
+  },
+  "quote1": {
+    "message": "Jou feed is leeg. Terug na die belangrike werk!"
+  },
+  "quote2": {
+    "message": "Niks nuuts het jou aandag hier nodig nie. Gaan voort!"
+  },
+  "quote3": {
+    "message": "Feed is geblokkeer. Hierdie tyd is meer werd as ’n paar plasings."
+  },
+  "quote4": {
+    "message": "Stilte is goud. Die feed rus; fokus op jou werk."
+  }
+}

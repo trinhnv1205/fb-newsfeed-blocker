@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Odaklı kalmak için Facebook akışını engelleyin. Yalnızca facebook.com'da çalışır, açılır pencerede bir düğme vardır."
+  },
+  "popupDesc": {
+    "message": "Facebook akışını engeller. Değişiklikler yeniden yüklemeden hemen uygulanır."
+  },
+  "blockFeed": {
+    "message": "Haber akışını engelle"
+  },
+  "hideStories": {
+    "message": "Hikâyeleri de gizle"
+  },
+  "hideSponsored": {
+    "message": "Sağ reklamları gizle"
+  },
+  "showNotice": {
+    "message": "Yedek bildirimi göster"
+  },
+  "openFacebook": {
+    "message": "Facebook'u aç"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "noticeTitle": {
+    "message": "Haber akışı engellendi"
+  },
+  "showOnce": {
+    "message": "Akışı bu seferlik göster"
+  },
+  "quote1": {
+    "message": "Akışın boş. Önemli işine geri dön!"
+  },
+  "quote2": {
+    "message": "Burada dikkatini gerektiren yeni bir şey yok. Devam et!"
+  },
+  "quote3": {
+    "message": "Akış engellendi. Bu zaman birkaç gönderiden daha değerli."
+  },
+  "quote4": {
+    "message": "Sessizlik altındır. Akış dinleniyor; işine odaklan."
+  }
+}

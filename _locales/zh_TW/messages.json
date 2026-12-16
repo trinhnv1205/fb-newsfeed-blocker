@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "封鎖 Facebook 動態牆以保持專注。僅在 facebook.com 運作，彈出視窗中有開關。"
+  },
+  "popupDesc": {
+    "message": "封鎖 Facebook 動態牆。變更即時生效，無需重新載入。"
+  },
+  "blockFeed": {
+    "message": "封鎖動態牆"
+  },
+  "hideStories": {
+    "message": "也隱藏限時動態"
+  },
+  "hideSponsored": {
+    "message": "隱藏側欄廣告"
+  },
+  "showNotice": {
+    "message": "顯示替代通知"
+  },
+  "openFacebook": {
+    "message": "開啟 Facebook"
+  },
+  "saved": {
+    "message": "已儲存"
+  },
+  "noticeTitle": {
+    "message": "動態牆已封鎖"
+  },
+  "showOnce": {
+    "message": "這次顯示動態牆"
+  },
+  "quote1": {
+    "message": "你的動態牆是空的。回到重要的工作吧！"
+  },
+  "quote2": {
+    "message": "這裡沒有需要你注意的新內容。繼續吧！"
+  },
+  "quote3": {
+    "message": "動態牆已封鎖。這段時間比幾篇貼文更珍貴。"
+  },
+  "quote4": {
+    "message": "安靜是金。動態牆正在休息，專注工作吧。"
+  }
+}

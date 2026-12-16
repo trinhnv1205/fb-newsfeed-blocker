@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "ધ્યાન કેન્દ્રિત રાખવા Facebook ન્યૂઝ ફીડ બ્લોક કરો. ફક્ત facebook.com પર કામ કરે છે, પોપઅપમાં સ્વિચ સાથે।"
+  },
+  "popupDesc": {
+    "message": "Facebook ફીડ બ્લોક કરે છે. ફેરફારો તરત લાગુ થાય છે, રીલોડની જરૂર નથી।"
+  },
+  "blockFeed": {
+    "message": "ન્યૂઝ ફીડ બ્લોક કરો"
+  },
+  "hideStories": {
+    "message": "સ્ટોરીઝ પણ છુપાવો"
+  },
+  "hideSponsored": {
+    "message": "સાઇડ જાહેરાતો છુપાવો"
+  },
+  "showNotice": {
+    "message": "વૈકલ્પિક સૂચના બતાવો"
+  },
+  "openFacebook": {
+    "message": "Facebook ખોલો"
+  },
+  "saved": {
+    "message": "સાચવ્યું"
+  },
+  "noticeTitle": {
+    "message": "ન્યૂઝ ફીડ બ્લોક છે"
+  },
+  "showOnce": {
+    "message": "આ વખતે ફીડ બતાવો"
+  },
+  "quote1": {
+    "message": "તમારી ફીડ ખાલી છે. મહત્વપૂર્ણ કામ પર પાછા ફરો!"
+  },
+  "quote2": {
+    "message": "અહીં કંઈ નવું તમારું ધ્યાન માંગતું નથી. આગળ વધો!"
+  },
+  "quote3": {
+    "message": "ફીડ બ્લોક છે. આ સમય થોડા પોસ્ટ કરતાં વધુ મૂલ્યવાન છે."
+  },
+  "quote4": {
+    "message": "શાંતિ સોનું છે. ફીડ આરામ કરી રહી છે; કામ પર ધ્યાન આપો।"
+  }
+}

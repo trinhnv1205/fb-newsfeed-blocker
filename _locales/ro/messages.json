@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blocați fluxul Facebook pentru a rămâne concentrat. Funcționează doar pe facebook.com, cu un comutator în fereastra pop-up."
+  },
+  "popupDesc": {
+    "message": "Blochează fluxul Facebook. Modificările se aplică imediat, fără reîncărcare."
+  },
+  "blockFeed": {
+    "message": "Blocați fluxul de știri"
+  },
+  "hideStories": {
+    "message": "Ascundeți și poveștile"
+  },
+  "hideSponsored": {
+    "message": "Ascundeți reclamele laterale"
+  },
+  "showNotice": {
+    "message": "Afișați mesajul de înlocuire"
+  },
+  "openFacebook": {
+    "message": "Deschideți Facebook"
+  },
+  "saved": {
+    "message": "Salvat"
+  },
+  "noticeTitle": {
+    "message": "Fluxul de știri este blocat"
+  },
+  "showOnce": {
+    "message": "Afișați fluxul de data aceasta"
+  },
+  "quote1": {
+    "message": "Fluxul dvs. este gol. Înapoi la munca importantă!"
+  },
+  "quote2": {
+    "message": "Nimic nou nu vă cere atenția aici. Continuați!"
+  },
+  "quote3": {
+    "message": "Fluxul este blocat. Acest timp valorează mai mult decât câteva postări."
+  },
+  "quote4": {
+    "message": "Tăcerea este aur. Fluxul se odihnește; concentrați-vă pe muncă."
+  }
+}

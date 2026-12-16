@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Facebook のニュースフィードをブロックして集中を保ちます。facebook.com のみで動作し、ポップアップにスイッチがあります。"
+  },
+  "popupDesc": {
+    "message": "Facebook フィードをブロックします。変更は再読み込みなしで即時反映されます。"
+  },
+  "blockFeed": {
+    "message": "ニュースフィードをブロック"
+  },
+  "hideStories": {
+    "message": "ストーリーズも非表示"
+  },
+  "hideSponsored": {
+    "message": "サイド広告を非表示"
+  },
+  "showNotice": {
+    "message": "代替メッセージを表示"
+  },
+  "openFacebook": {
+    "message": "Facebook を開く"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "noticeTitle": {
+    "message": "ニュースフィードをブロック中"
+  },
+  "showOnce": {
+    "message": "今回だけフィードを表示"
+  },
+  "quote1": {
+    "message": "フィードは空です。大切な仕事に戻りましょう！"
+  },
+  "quote2": {
+    "message": "ここに注意が必要な新しいものはありません。そのまま続けましょう！"
+  },
+  "quote3": {
+    "message": "フィードはブロックされています。この時間は数件の投稿より価値があります。"
+  },
+  "quote4": {
+    "message": "静寂は金です。フィードは休憩中です。仕事に集中しましょう。"
+  }
+}

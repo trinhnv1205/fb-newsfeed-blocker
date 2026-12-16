@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "लक्ष केंद्रित राहण्यासाठी Facebook न्यूज फीड ब्लॉक करा. फक्त facebook.com वर काम करते, पॉपअपमध्ये स्विच आहे."
+  },
+  "popupDesc": {
+    "message": "Facebook फीड ब्लॉक करते. बदल त्वरित लागू होतात, रीलोडची गरज नाही."
+  },
+  "blockFeed": {
+    "message": "न्यूज फीड ब्लॉक करा"
+  },
+  "hideStories": {
+    "message": "स्टोरीजही लपवा"
+  },
+  "hideSponsored": {
+    "message": "बाजूच्या जाहिराती लपवा"
+  },
+  "showNotice": {
+    "message": "पर्यायी सूचना दाखवा"
+  },
+  "openFacebook": {
+    "message": "Facebook उघडा"
+  },
+  "saved": {
+    "message": "जतन केले"
+  },
+  "noticeTitle": {
+    "message": "न्यूज फीड ब्लॉक आहे"
+  },
+  "showOnce": {
+    "message": "यावेळी फीड दाखवा"
+  },
+  "quote1": {
+    "message": "तुमची फीड रिकामी आहे. महत्त्वाच्या कामाकडे परत जा!"
+  },
+  "quote2": {
+    "message": "येथे काहीही नवीन तुमचे लक्ष मागत नाही. पुढे चला!"
+  },
+  "quote3": {
+    "message": "फीड ब्लॉक आहे. हा वेळ काही पोस्टपेक्षा मौल्यवान आहे."
+  },
+  "quote4": {
+    "message": "शांतता हे सोने आहे. फीड विश्रांती घेत आहे; कामावर लक्ष द्या."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Chặn News Feed (bảng tin) trên Facebook để bớt phân tâm. Chỉ chạy trên facebook.com, bật/tắt ngay trong popup."
+  },
+  "popupDesc": {
+    "message": "Chặn bảng tin Facebook. Bật/tắt có hiệu lực ngay, không cần reload."
+  },
+  "blockFeed": {
+    "message": "Chặn News Feed"
+  },
+  "hideStories": {
+    "message": "Ẩn cả Stories"
+  },
+  "hideSponsored": {
+    "message": "Ẩn cột quảng cáo bên phải"
+  },
+  "showNotice": {
+    "message": "Hiện thông báo thay thế"
+  },
+  "openFacebook": {
+    "message": "Mở Facebook"
+  },
+  "saved": {
+    "message": "Đã lưu"
+  },
+  "noticeTitle": {
+    "message": "News Feed đã bị chặn"
+  },
+  "showOnce": {
+    "message": "Hiện bảng tin lần này"
+  },
+  "quote1": {
+    "message": "Bảng tin trống. Quay lại làm việc quan trọng hơn nào."
+  },
+  "quote2": {
+    "message": "Không có gì mới cần xem ở đây cả. Tiếp tục công việc nhé!"
+  },
+  "quote3": {
+    "message": "News Feed đã bị chặn. Thời gian này quý giá hơn vài bài viết."
+  },
+  "quote4": {
+    "message": "Im lặng là vàng. Bảng tin đang nghỉ ngơi; hãy tập trung làm việc."
+  }
+}

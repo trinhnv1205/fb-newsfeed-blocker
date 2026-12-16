@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokeatu Facebookeko berrien jarioa arretan mantentzeko. facebook.com-en bakarrik funtzionatzen du, leiho gaineratuan etengailu batekin."
+  },
+  "popupDesc": {
+    "message": "Facebookeko jarioa blokeatzen du. Aldaketak berehala aplikatzen dira, birkargatu beharrik gabe."
+  },
+  "blockFeed": {
+    "message": "Blokeatu berrien jarioa"
+  },
+  "hideStories": {
+    "message": "Ezkutatu istorioak ere"
+  },
+  "hideSponsored": {
+    "message": "Ezkutatu albo-iragarkiak"
+  },
+  "showNotice": {
+    "message": "Erakutsi ordezko oharra"
+  },
+  "openFacebook": {
+    "message": "Ireki Facebook"
+  },
+  "saved": {
+    "message": "Gordeta"
+  },
+  "noticeTitle": {
+    "message": "Berrien jarioa blokeatuta dago"
+  },
+  "showOnce": {
+    "message": "Erakutsi jarioa oraingoan"
+  },
+  "quote1": {
+    "message": "Zure jarioa hutsik dago. Itzuli lan garrantzitsura!"
+  },
+  "quote2": {
+    "message": "Hemen ez dago arreta behar duen berririk. Jarraitu!"
+  },
+  "quote3": {
+    "message": "Jarioa blokeatuta dago. Denbora hau argitalpen gutxi batzuk baino baliotsuagoa da."
+  },
+  "quote4": {
+    "message": "Isiltasuna urrea da. Jarioa atseden hartzen ari da; kontzentratu zure lanean."
+  }
+}

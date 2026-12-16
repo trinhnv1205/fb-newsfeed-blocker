@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Zuia mpasho wa habari wa Facebook ili uwe na umakini. Kazi ni facebook.com tu, ukiwa na swichi kwenye kipopup."
+  },
+  "popupDesc": {
+    "message": "Inazuia mpasho wa Facebook. Mabadiliko yanatumika mara moja, bila kupakia upya."
+  },
+  "blockFeed": {
+    "message": "Zuia mpasho wa habari"
+  },
+  "hideStories": {
+    "message": "Ficha pia Hadithi"
+  },
+  "hideSponsored": {
+    "message": "Ficha matangazo ya pembeni"
+  },
+  "showNotice": {
+    "message": "Onyesha arifa mbadala"
+  },
+  "openFacebook": {
+    "message": "Fungua Facebook"
+  },
+  "saved": {
+    "message": "Imehifadhiwa"
+  },
+  "noticeTitle": {
+    "message": "Mpasho wa habari umezuiwa"
+  },
+  "showOnce": {
+    "message": "Onyesha mpasho mara hii"
+  },
+  "quote1": {
+    "message": "Mpasho wako ni tupu. Rudi kwenye kazi muhimu!"
+  },
+  "quote2": {
+    "message": "Hakuna kitu kipya kinachohitaji umakini wako hapa. Endelea!"
+  },
+  "quote3": {
+    "message": "Mpasho umezuiwa. Muda huu una thamani zaidi ya machapisho machache."
+  },
+  "quote4": {
+    "message": "Ukimya ni dhahabu. Mpasho unapumzika; zingatia kazi yako."
+  }
+}

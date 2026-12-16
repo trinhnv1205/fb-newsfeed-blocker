@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokirajte vir Facebook, da ostanete osredotočeni. Deluje samo na facebook.com, s stikalom v pojavnem oknu."
+  },
+  "popupDesc": {
+    "message": "Blokira vir Facebook. Spremembe začnejo veljati takoj, brez ponovnega nalaganja."
+  },
+  "blockFeed": {
+    "message": "Blokiraj novice"
+  },
+  "hideStories": {
+    "message": "Skrij tudi zgodbe"
+  },
+  "hideSponsored": {
+    "message": "Skrij stranske oglase"
+  },
+  "showNotice": {
+    "message": "Prikaži nadomestno obvestilo"
+  },
+  "openFacebook": {
+    "message": "Odpri Facebook"
+  },
+  "saved": {
+    "message": "Shranjeno"
+  },
+  "noticeTitle": {
+    "message": "Vir novic je blokiran"
+  },
+  "showOnce": {
+    "message": "Prikaži vir tokrat"
+  },
+  "quote1": {
+    "message": "Vaš vir je prazen. Nazaj k pomembnemu delu!"
+  },
+  "quote2": {
+    "message": "Tukaj nič novega ne potrebuje vaše pozornosti. Nadaljujte!"
+  },
+  "quote3": {
+    "message": "Vir je blokiran. Ta čas je vreden več kot nekaj objav."
+  },
+  "quote4": {
+    "message": "Tišina je zlato. Vir počiva; osredotočite se na delo."
+  }
+}

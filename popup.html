@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        width: 280px;
+        margin: 0;
+        padding: 16px;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: #050505;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 4px;
+      }
+      .desc {
+        font-size: 12px;
+        color: #65676b;
+        margin: 0 0 12px;
+      }
+      label.row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 0;
+        font-size: 13px;
+        cursor: pointer;
+      }
+      label.row input {
+        width: 16px;
+        height: 16px;
+        accent-color: #0866ff;
+      }
+      label.row.disabled {
+        opacity: 0.45;
+        pointer-events: none;
+      }
+      .status {
+        font-size: 12px;
+        margin: 10px 0 0;
+        color: #0866ff;
+        min-height: 16px;
+      }
+      a.open-fb {
+        display: inline-block;
+        margin-top: 8px;
+        font-size: 12px;
+        color: #0866ff;
+        text-decoration: none;
+      }
+      a.open-fb:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 data-i18n="extName">FB News Feed Blocker</h1>
+    <p class="desc" data-i18n="popupDesc">Block the Facebook News Feed. Changes apply instantly, no reload needed.</p>
+
+    <label class="row"><input type="checkbox" id="enabled" /> <span data-i18n="blockFeed">Block News Feed</span></label>
+    <label class="row" id="row-hideStories"><input type="checkbox" id="hideStories" /> <span data-i18n="hideStories">Hide Stories too</span></label>
+    <label class="row" id="row-hideSponsored"><input type="checkbox" id="hideSponsored" /> <span data-i18n="hideSponsored">Hide right-rail ads</span></label>
+    <label class="row" id="row-showNotice"><input type="checkbox" id="showNotice" /> <span data-i18n="showNotice">Show replacement notice</span></label>
+
+    <p class="status" id="status"></p>
+    <a class="open-fb" href="https://www.facebook.com/" target="_blank" rel="noreferrer"><span data-i18n="openFacebook">Open Facebook</span> ↗</a>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

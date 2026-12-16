@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blockera Facebook-flödet för att hålla fokus. Fungerar bara på facebook.com, med en brytare i popupen."
+  },
+  "popupDesc": {
+    "message": "Blockerar Facebook-flödet. Ändringar gäller direkt, utan omladdning."
+  },
+  "blockFeed": {
+    "message": "Blockera nyhetsflödet"
+  },
+  "hideStories": {
+    "message": "Dölj även Stories"
+  },
+  "hideSponsored": {
+    "message": "Dölj annonser i sidan"
+  },
+  "showNotice": {
+    "message": "Visa ersättningsmeddelande"
+  },
+  "openFacebook": {
+    "message": "Öppna Facebook"
+  },
+  "saved": {
+    "message": "Sparat"
+  },
+  "noticeTitle": {
+    "message": "Nyhetsflödet är blockerat"
+  },
+  "showOnce": {
+    "message": "Visa flödet den här gången"
+  },
+  "quote1": {
+    "message": "Ditt flöde är tomt. Tillbaka till det viktiga arbetet!"
+  },
+  "quote2": {
+    "message": "Inget nytt behöver din uppmärksamhet här. Fortsätt!"
+  },
+  "quote3": {
+    "message": "Flödet är blockerat. Den här tiden är värd mer än några inlägg."
+  },
+  "quote4": {
+    "message": "Tystnad är guld. Flödet vilar; fokusera på ditt arbete."
+  }
+}

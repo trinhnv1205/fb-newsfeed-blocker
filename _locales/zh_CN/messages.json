@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "屏蔽 Facebook 信息流以保持专注。仅在 facebook.com 上运行，弹窗中带开关。"
+  },
+  "popupDesc": {
+    "message": "屏蔽 Facebook 信息流。更改立即生效，无需刷新。"
+  },
+  "blockFeed": {
+    "message": "屏蔽信息流"
+  },
+  "hideStories": {
+    "message": "同时隐藏快拍"
+  },
+  "hideSponsored": {
+    "message": "隐藏右侧广告"
+  },
+  "showNotice": {
+    "message": "显示替代提示"
+  },
+  "openFacebook": {
+    "message": "打开 Facebook"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "noticeTitle": {
+    "message": "信息流已屏蔽"
+  },
+  "showOnce": {
+    "message": "这次显示信息流"
+  },
+  "quote1": {
+    "message": "你的信息流是空的。回到重要的工作吧！"
+  },
+  "quote2": {
+    "message": "这里没有需要你关注的新内容。继续吧！"
+  },
+  "quote3": {
+    "message": "信息流已屏蔽。这段时间比几条帖子更宝贵。"
+  },
+  "quote4": {
+    "message": "安静是金。信息流正在休息，专注工作吧。"
+  }
+}

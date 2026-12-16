@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Estä Facebook-syöte pysyäksesi keskittyneenä. Toimii vain osoitteessa facebook.com, kytkin ponnahdusikkunassa."
+  },
+  "popupDesc": {
+    "message": "Estää Facebook-syötteen. Muutokset astuvat voimaan heti, ilman uudelleenlatausta."
+  },
+  "blockFeed": {
+    "message": "Estä uutissyöte"
+  },
+  "hideStories": {
+    "message": "Piilota myös Stories"
+  },
+  "hideSponsored": {
+    "message": "Piilota sivumainokset"
+  },
+  "showNotice": {
+    "message": "Näytä korvausviesti"
+  },
+  "openFacebook": {
+    "message": "Avaa Facebook"
+  },
+  "saved": {
+    "message": "Tallennettu"
+  },
+  "noticeTitle": {
+    "message": "Uutissyöte on estetty"
+  },
+  "showOnce": {
+    "message": "Näytä syöte tällä kertaa"
+  },
+  "quote1": {
+    "message": "Syötteesi on tyhjä. Takaisin tärkeään työhön!"
+  },
+  "quote2": {
+    "message": "Täällä ei ole mitään uutta, mikä tarvitsisi huomiotasi. Jatka!"
+  },
+  "quote3": {
+    "message": "Syöte on estetty. Tämä aika on arvokkaampi kuin muutama julkaisu."
+  },
+  "quote4": {
+    "message": "Hiljaisuus on kultaa. Syöte lepää; keskity työhosi."
+  }
+}

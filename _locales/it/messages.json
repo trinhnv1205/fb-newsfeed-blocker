@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blocca il feed di Facebook per restare concentrato. Funziona solo su facebook.com, con un interruttore nel popup."
+  },
+  "popupDesc": {
+    "message": "Blocca il feed di Facebook. Le modifiche si applicano subito, senza ricaricare."
+  },
+  "blockFeed": {
+    "message": "Blocca News Feed"
+  },
+  "hideStories": {
+    "message": "Nascondi anche le storie"
+  },
+  "hideSponsored": {
+    "message": "Nascondi annunci laterali"
+  },
+  "showNotice": {
+    "message": "Mostra avviso sostitutivo"
+  },
+  "openFacebook": {
+    "message": "Apri Facebook"
+  },
+  "saved": {
+    "message": "Salvato"
+  },
+  "noticeTitle": {
+    "message": "News Feed bloccato"
+  },
+  "showOnce": {
+    "message": "Mostra il feed questa volta"
+  },
+  "quote1": {
+    "message": "Il tuo feed è vuoto. Torna al lavoro importante!"
+  },
+  "quote2": {
+    "message": "Niente di nuovo richiede la tua attenzione qui. Continua così!"
+  },
+  "quote3": {
+    "message": "Feed bloccato. Questo tempo vale più di qualche post."
+  },
+  "quote4": {
+    "message": "Il silenzio è d’oro. Il feed riposa; concentrati sul lavoro."
+  }
+}

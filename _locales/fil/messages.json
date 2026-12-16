@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "I-block ang Facebook feed upang manatiling nakatuon. Gumagana lamang sa facebook.com, may switch sa popup."
+  },
+  "popupDesc": {
+    "message": "Hinaharangan ang Facebook feed. Nagkakabisa agad ang mga pagbabago, hindi na kailangan ng reload."
+  },
+  "blockFeed": {
+    "message": "I-block ang news feed"
+  },
+  "hideStories": {
+    "message": "Itago rin ang Stories"
+  },
+  "hideSponsored": {
+    "message": "Itago ang mga ad sa gilid"
+  },
+  "showNotice": {
+    "message": "Ipakita ang kapalit na abiso"
+  },
+  "openFacebook": {
+    "message": "Buksan ang Facebook"
+  },
+  "saved": {
+    "message": "Na-save"
+  },
+  "noticeTitle": {
+    "message": "Naka-block ang news feed"
+  },
+  "showOnce": {
+    "message": "Ipakita ang feed sa pagkakataong ito"
+  },
+  "quote1": {
+    "message": "Walang laman ang feed mo. Bumalik sa mahalagang trabaho!"
+  },
+  "quote2": {
+    "message": "Walang bagong nangangailangan ng pansin mo rito. Magpatuloy ka!"
+  },
+  "quote3": {
+    "message": "Naka-block ang feed. Mas mahalaga ang oras na ito kaysa ilang posts."
+  },
+  "quote4": {
+    "message": "Ginto ang katahimikan. Nagpapahinga ang feed; tumuon sa trabaho."
+  }
+}

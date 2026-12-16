@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Bloķējiet Facebook ziņu plūsmu, lai saglabātu koncentrēšanos. Darbojas tikai vietnē facebook.com, ar slēdzi uznirstošajā logā."
+  },
+  "popupDesc": {
+    "message": "Bloķē Facebook plūsmu. Izmaiņas stājas spēkā uzreiz, bez atkārtotas ielādes."
+  },
+  "blockFeed": {
+    "message": "Bloķēt ziņu plūsmu"
+  },
+  "hideStories": {
+    "message": "Paslēpt arī stāstus"
+  },
+  "hideSponsored": {
+    "message": "Paslēpt sānu reklāmas"
+  },
+  "showNotice": {
+    "message": "Rādīt aizstājējpaziņojumu"
+  },
+  "openFacebook": {
+    "message": "Atvērt Facebook"
+  },
+  "saved": {
+    "message": "Saglabāts"
+  },
+  "noticeTitle": {
+    "message": "Ziņu plūsma ir bloķēta"
+  },
+  "showOnce": {
+    "message": "Rādīt plūsmu šoreiz"
+  },
+  "quote1": {
+    "message": "Jūsu plūsma ir tukša. Atgriezieties pie svarīgā darba!"
+  },
+  "quote2": {
+    "message": "Šeit nekas jauns neprasa jūsu uzmanību. Turpiniet!"
+  },
+  "quote3": {
+    "message": "Plūsma ir bloķēta. Šis laiks ir vērtīgāks par dažiem ierakstiem."
+  },
+  "quote4": {
+    "message": "Klusums ir zelts. Plūsma atpūšas; koncentrējieties darbam."
+  }
+}

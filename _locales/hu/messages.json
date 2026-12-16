@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokkolja a Facebook-hírfolyamot, hogy koncentrált maradjon. Csak a facebook.com oldalon működik, kapcsolóval a felugró ablakban."
+  },
+  "popupDesc": {
+    "message": "Blokkolja a Facebook-folyamot. A változások azonnal érvényesek, újratöltés nélkül."
+  },
+  "blockFeed": {
+    "message": "Hírfolyam blokkolása"
+  },
+  "hideStories": {
+    "message": "Stories elrejtése is"
+  },
+  "hideSponsored": {
+    "message": "Oldalsó hirdetések elrejtése"
+  },
+  "showNotice": {
+    "message": "Helyettesítő üzenet megjelenítése"
+  },
+  "openFacebook": {
+    "message": "Facebook megnyitása"
+  },
+  "saved": {
+    "message": "Mentve"
+  },
+  "noticeTitle": {
+    "message": "A hírfolyam blokkolva van"
+  },
+  "showOnce": {
+    "message": "Folyam megjelenítése ezúttal"
+  },
+  "quote1": {
+    "message": "A folyama üres. Vissza a fontos munkához!"
+  },
+  "quote2": {
+    "message": "Itt semmi új nem igényli a figyelmét. Folytassa!"
+  },
+  "quote3": {
+    "message": "A folyam blokkolva van. Ez az idő többet ér néhány bejegyzésnél."
+  },
+  "quote4": {
+    "message": "A csend arany. A folyam pihen; koncentráljon a munkájára."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Bloquez le fil d’actualités Facebook pour rester concentré. Fonctionne uniquement sur facebook.com, avec un bouton dans la fenêtre contextuelle."
+  },
+  "popupDesc": {
+    "message": "Bloquez le fil Facebook. Les changements s’appliquent instantanément, sans rechargement."
+  },
+  "blockFeed": {
+    "message": "Bloquer le fil d’actualités"
+  },
+  "hideStories": {
+    "message": "Masquer aussi les stories"
+  },
+  "hideSponsored": {
+    "message": "Masquer les pubs latérales"
+  },
+  "showNotice": {
+    "message": "Afficher le message de remplacement"
+  },
+  "openFacebook": {
+    "message": "Ouvrir Facebook"
+  },
+  "saved": {
+    "message": "Enregistré"
+  },
+  "noticeTitle": {
+    "message": "Fil d’actualités bloqué"
+  },
+  "showOnce": {
+    "message": "Afficher le fil cette fois"
+  },
+  "quote1": {
+    "message": "Votre fil est vide. Retournez au travail important !"
+  },
+  "quote2": {
+    "message": "Rien de nouveau ne requiert votre attention ici. Continuez !"
+  },
+  "quote3": {
+    "message": "Fil bloqué. Ce temps vaut plus que quelques publications."
+  },
+  "quote4": {
+    "message": "Le silence est d’or. Le fil se repose ; concentrez-vous sur votre travail."
+  }
+}

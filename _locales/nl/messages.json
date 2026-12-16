@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokkeer de Facebook-feed om gefocust te blijven. Werkt alleen op facebook.com, met een schakelaar in de pop-up."
+  },
+  "popupDesc": {
+    "message": "Blokkeer de Facebook-feed. Wijzigingen gelden direct, zonder herladen."
+  },
+  "blockFeed": {
+    "message": "Nieuwsfeed blokkeren"
+  },
+  "hideStories": {
+    "message": "Verberg ook Stories"
+  },
+  "hideSponsored": {
+    "message": "Verberg zijreclames"
+  },
+  "showNotice": {
+    "message": "Vervangende melding tonen"
+  },
+  "openFacebook": {
+    "message": "Facebook openen"
+  },
+  "saved": {
+    "message": "Opgeslagen"
+  },
+  "noticeTitle": {
+    "message": "Nieuwsfeed geblokkeerd"
+  },
+  "showOnce": {
+    "message": "Feed deze keer tonen"
+  },
+  "quote1": {
+    "message": "Je feed is leeg. Terug naar het belangrijke werk!"
+  },
+  "quote2": {
+    "message": "Niets nieuws vraagt hier je aandacht. Blijf doorgaan!"
+  },
+  "quote3": {
+    "message": "Feed geblokkeerd. Deze tijd is meer waard dan een paar berichten."
+  },
+  "quote4": {
+    "message": "Stilte is goud. De feed rust uit; concentreer je op je werk."
+  }
+}

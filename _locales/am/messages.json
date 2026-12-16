@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "ትኩረት ለመጠበቅ የFacebook ዜና ምግብን ያግዱ። በ facebook.com ላይ ብቻ ይሰራል፣ በብቅ ክፍል ውስጥ ማብሪያ ጋር።"
+  },
+  "popupDesc": {
+    "message": "የFacebook ምግብን ያግዳል። ለውጦች ወዲያውኑ ይተገበራሉ፣ እንደገና መጫን አያስፈልግም።"
+  },
+  "blockFeed": {
+    "message": "የዜና ምግብን አግድ"
+  },
+  "hideStories": {
+    "message": "ታሪኮችንም ደብቅ"
+  },
+  "hideSponsored": {
+    "message": "የጎን ማስታወቂያዎችን ደብቅ"
+  },
+  "showNotice": {
+    "message": "ተተኪ ማሳወቂያን አሳይ"
+  },
+  "openFacebook": {
+    "message": "Facebookን ክፈት"
+  },
+  "saved": {
+    "message": "ተቀምጧል"
+  },
+  "noticeTitle": {
+    "message": "የዜና ምግቡ ታግዷል"
+  },
+  "showOnce": {
+    "message": "ይህን ጊዜ ምግቡን አሳይ"
+  },
+  "quote1": {
+    "message": "ምግብዎ ባዶ ነው። ወደ አስፈላጊው ስራ ይመለሱ!"
+  },
+  "quote2": {
+    "message": "እዚህ አዲስ ነገር ትኩረትዎን አይፈልግም። ቀጥሉ!"
+  },
+  "quote3": {
+    "message": "ምግቡ ታግዷል። ይህ ጊዜ ከጥቂት ልጥፎች የበለጠ ዋጋ አለው።"
+  },
+  "quote4": {
+    "message": "ዝምታ ወርቅ ነው። ምግቡ እረፍት ላይ ነው፤ በስራዎ ላይ ያተኩሩ።"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Block the Facebook News Feed to stay focused. Runs only on facebook.com, with an on/off toggle in the popup."
+  },
+  "popupDesc": {
+    "message": "Block the Facebook News Feed. Changes apply instantly, no reload needed."
+  },
+  "blockFeed": {
+    "message": "Block News Feed"
+  },
+  "hideStories": {
+    "message": "Hide Stories too"
+  },
+  "hideSponsored": {
+    "message": "Hide right-rail ads"
+  },
+  "showNotice": {
+    "message": "Show replacement notice"
+  },
+  "openFacebook": {
+    "message": "Open Facebook"
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "noticeTitle": {
+    "message": "News Feed blocked"
+  },
+  "showOnce": {
+    "message": "Show feed this time"
+  },
+  "quote1": {
+    "message": "Your feed is empty. Back to more important work!"
+  },
+  "quote2": {
+    "message": "Nothing new needs your attention here. Keep going!"
+  },
+  "quote3": {
+    "message": "News Feed blocked. This time is worth more than a few posts."
+  },
+  "quote4": {
+    "message": "Quiet is golden. The feed is resting — stay focused on your work."
+  }
+}

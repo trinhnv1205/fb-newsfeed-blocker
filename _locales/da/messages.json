@@ -1,0 +1,47 @@
+{
+  "extName": {
+    "message": "FB News Feed Blocker"
+  },
+  "extDesc": {
+    "message": "Blokér Facebook-feed for at holde fokus. Fungerer kun på facebook.com, med en kontakt i pop op-vinduet."
+  },
+  "popupDesc": {
+    "message": "Blokerer Facebook-feed. Ændringer gælder med det samme, uden genindlæsning."
+  },
+  "blockFeed": {
+    "message": "Blokér nyhedsfeed"
+  },
+  "hideStories": {
+    "message": "Skjul også Stories"
+  },
+  "hideSponsored": {
+    "message": "Skjul sideannoncer"
+  },
+  "showNotice": {
+    "message": "Vis besked i stedet"
+  },
+  "openFacebook": {
+    "message": "Åbn Facebook"
+  },
+  "saved": {
+    "message": "Gemt"
+  },
+  "noticeTitle": {
+    "message": "Nyhedsfeed blokeret"
+  },
+  "showOnce": {
+    "message": "Vis feed denne gang"
+  },
+  "quote1": {
+    "message": "Dit feed er tomt. Tilbage til det vigtige arbejde!"
+  },
+  "quote2": {
+    "message": "Intet nyt kræver din opmærksomhed her. Fortsæt!"
+  },
+  "quote3": {
+    "message": "Feedet er blokeret. Denne tid er mere værd end et par opslag."
+  },
+  "quote4": {
+    "message": "Stilhed er guld. Feedet hviler; fokusér på dit arbejde."
+  }
+}
