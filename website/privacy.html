@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — FB News Feed Blocker</title>
+<meta name="description" content="FB News Feed Blocker collects no data. Settings are stored locally in your browser only.">
+<link rel="icon" href="assets/icon-128.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <img src="assets/icon-128.png" alt="FB News Feed Blocker icon">
+    <span class="brand">FB News Feed Blocker</span>
+    <nav>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#screenshots">Screenshots</a>
+      <a href="index.html#install">Install</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="doc">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 16, 2026</p>
+
+    <h2>1. Overview</h2>
+    <p>FB News Feed Blocker (“the Extension”) is a browser extension that hides the Facebook News Feed on facebook.com. <strong>The Extension collects no personal data.</strong> It has no user accounts, no analytics, no advertising, no tracking, and no remote servers.</p>
+
+    <h2>2. Data we collect</h2>
+    <p>None. Specifically, the Extension does not collect, transmit, sell, or share:</p>
+    <ul>
+      <li>Personal information (name, email address, or account identifiers);</li>
+      <li>Browsing history or page content;</li>
+      <li>Facebook posts, messages, photos, or any content you view;</li>
+      <li>Device identifiers, IP addresses, or location;</li>
+      <li>Usage analytics or telemetry of any kind.</li>
+    </ul>
+
+    <h2>3. Data stored locally on your device</h2>
+    <p>The Extension stores only your preferences, using your browser's local storage API (<code>chrome.storage.local</code> / <code>storage.local</code>):</p>
+    <ul>
+      <li>Whether News Feed blocking is enabled;</li>
+      <li>Whether Stories should also be hidden;</li>
+      <li>Whether right-rail sponsored content should be hidden;</li>
+      <li>Whether the replacement notice should be shown.</li>
+    </ul>
+    <p>This data never leaves your browser. Uninstalling the Extension removes it.</p>
+
+    <h2>4. Permissions and why they are needed</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td><code>storage</code></td><td>Save your on/off preferences locally on your device.</td></tr>
+      <tr><td>Host access to <code>facebook.com</code> and <code>www.facebook.com</code></td><td>Run the content script that hides the News Feed — only on Facebook, nowhere else.</td></tr>
+    </table>
+    <p>The Extension requests no other permissions: no cookies access, no tabs access, no downloads, no notifications, and no network requests of its own.</p>
+
+    <h2>5. How the Extension works</h2>
+    <p>When you open the Facebook home page, a content script running entirely in your browser finds the feed container on the page and hides it, optionally inserting a notice in its place. Everything happens locally; no information about the page or your activity is sent anywhere.</p>
+
+    <h2>6. Third parties</h2>
+    <p>The Extension contains no third-party analytics, advertising, or tracking code, and makes no requests to third-party servers. This website (the page you are reading) is a static information site; see the hosting provider's own policy for standard server logs.</p>
+
+    <h2>7. Children</h2>
+    <p>The Extension is not directed at children under 13, and it collects no data from anyone.</p>
+
+    <h2>8. Changes to this policy</h2>
+    <p>If this policy changes — for example, if a future version adds a feature that processes data — this page will be updated with a new “Last updated” date before the change applies. Because the Extension collects no data, material changes are not expected.</p>
+
+    <h2>9. Contact</h2>
+    <p>Questions about privacy? Contact the developer at <a href="mailto:blackwitch145@gmail.com">blackwitch145@gmail.com</a> or open an issue on <a href="https://github.com/trinhnv1205/fb-newsfeed-blocker" target="_blank" rel="noopener">GitHub</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <span>© 2026 trinhnv1205 · FB News Feed Blocker is unofficial and not affiliated with Meta Platforms, Inc. or Facebook.</span>
+    <nav>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="https://github.com/trinhnv1205/fb-newsfeed-blocker" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
