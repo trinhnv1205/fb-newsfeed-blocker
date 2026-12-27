@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "Keheningan adalah emas. Feed sedang istirahat; fokuslah pada pekerjaan."
+  },
+  "moreTitle": {
+    "message": "Karya gratis kami lainnya"
+  },
+  "promoCat": {
+    "message": "Kucing 3D mungil yang tinggal di browser Anda"
+  },
+  "promoFarm": {
+    "message": "Game kebun bergaya krayon, main di browser"
+  },
+  "promoPencil": {
+    "message": "Pertempuran strategi gambar tangan, main di browser"
   }
 }

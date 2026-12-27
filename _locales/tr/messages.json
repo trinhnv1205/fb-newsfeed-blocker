@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "Sessizlik altındır. Akış dinleniyor; işine odaklan."
+  },
+  "moreTitle": {
+    "message": "Diğer ücretsiz ürünlerimiz"
+  },
+  "promoCat": {
+    "message": "Tarayıcında yaşayan minik bir 3D kedi"
+  },
+  "promoFarm": {
+    "message": "Pastel boyayla çizilmiş çiftlik oyunu, tarayıcında oyna"
+  },
+  "promoPencil": {
+    "message": "Elle çizilmiş strateji savaşları, tarayıcında oyna"
   }
 }

@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "安靜是金。動態牆正在休息，專注工作吧。"
+  },
+  "moreTitle": {
+    "message": "我們的其他免費作品"
+  },
+  "promoCat": {
+    "message": "住在瀏覽器裡的 3D 小貓"
+  },
+  "promoFarm": {
+    "message": "蠟筆畫風的溫馨農場遊戲，瀏覽器即玩"
+  },
+  "promoPencil": {
+    "message": "手繪風格的策略戰鬥，瀏覽器即玩"
   }
 }

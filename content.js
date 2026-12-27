@@ -140,8 +140,7 @@ function ensureNotice(anchorEl) {
     const quotes = localizedQuotes();
     const daySeed = Math.floor(Date.now() / 86400000) % quotes.length;
     const icon = document.createElement("div");
-    icon.className = "fb-blocker-icon";
-    icon.textContent = "🌿";
+    icon.className = "fb-blocker-icon"; // hình nằm trong content.css
     const heading = document.createElement("h2");
     heading.textContent = t("noticeTitle", "News Feed blocked");
     const quote = document.createElement("p");

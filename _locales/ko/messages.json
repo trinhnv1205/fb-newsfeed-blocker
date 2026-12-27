@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "침묵은 금입니다. 피드는 쉬고 있습니다. 업무에 집중하세요."
+  },
+  "moreTitle": {
+    "message": "우리가 만든 다른 무료 작품"
+  },
+  "promoCat": {
+    "message": "브라우저에 사는 작은 3D 고양이"
+  },
+  "promoFarm": {
+    "message": "크레용으로 그린 아늑한 농장 게임, 브라우저에서 플레이"
+  },
+  "promoPencil": {
+    "message": "손으로 그린 전략 전투, 브라우저에서 플레이"
   }
 }
