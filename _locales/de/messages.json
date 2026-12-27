@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "Stille ist Gold. Der Feed ruht — konzentriere dich auf deine Arbeit."
+  },
+  "moreTitle": {
+    "message": "Mehr Kostenloses von uns"
+  },
+  "promoCat": {
+    "message": "Eine kleine 3D-Katze, die in deinem Browser wohnt"
+  },
+  "promoFarm": {
+    "message": "Gemütliches Farmspiel in Wachsmalstift-Optik, direkt im Browser"
+  },
+  "promoPencil": {
+    "message": "Handgezeichnete Strategieschlachten, direkt im Browser"
   }
 }

@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "安静是金。信息流正在休息，专注工作吧。"
+  },
+  "moreTitle": {
+    "message": "我们的其他免费作品"
+  },
+  "promoCat": {
+    "message": "住在浏览器里的 3D 小猫"
+  },
+  "promoFarm": {
+    "message": "蜡笔画风的温馨农场游戏，浏览器即玩"
+  },
+  "promoPencil": {
+    "message": "手绘风格的策略战斗，浏览器即玩"
   }
 }

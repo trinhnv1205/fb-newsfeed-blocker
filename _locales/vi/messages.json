@@ -27,7 +27,7 @@
     "message": "Đã lưu"
   },
   "noticeTitle": {
-    "message": "News Feed đã bị chặn"
+    "message": "Bảng tin đang ngủ"
   },
   "showOnce": {
     "message": "Hiện bảng tin lần này"
@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "Im lặng là vàng. Bảng tin đang nghỉ ngơi; hãy tập trung làm việc."
+  },
+  "moreTitle": {
+    "message": "Các sản phẩm miễn phí khác của chúng tôi"
+  },
+  "promoCat": {
+    "message": "Chú mèo 3D tí hon sống trong trình duyệt"
+  },
+  "promoFarm": {
+    "message": "Game nông trại vẽ sáp màu, chơi ngay trên trình duyệt"
+  },
+  "promoPencil": {
+    "message": "Game chiến thuật vẽ tay, chơi ngay trên trình duyệt"
   }
 }

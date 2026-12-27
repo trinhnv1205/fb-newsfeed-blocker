@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "El silencio es oro. El feed descansa; concéntrate en tu trabajo."
+  },
+  "moreTitle": {
+    "message": "Más cosas gratis que hemos creado"
+  },
+  "promoCat": {
+    "message": "Un gatito 3D que vive en tu navegador"
+  },
+  "promoFarm": {
+    "message": "Juego de granja dibujado con crayones, en tu navegador"
+  },
+  "promoPencil": {
+    "message": "Batallas de estrategia dibujadas a mano, en tu navegador"
   }
 }

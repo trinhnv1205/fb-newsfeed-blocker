@@ -27,7 +27,7 @@
     "message": "Saved"
   },
   "noticeTitle": {
-    "message": "News Feed blocked"
+    "message": "Your feed is asleep"
   },
   "showOnce": {
     "message": "Show feed this time"
@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "Quiet is golden. The feed is resting — stay focused on your work."
+  },
+  "moreTitle": {
+    "message": "More free things we made"
+  },
+  "promoCat": {
+    "message": "A tiny 3D cat that lives in your browser"
+  },
+  "promoFarm": {
+    "message": "Cozy crayon farm game, plays in your browser"
+  },
+  "promoPencil": {
+    "message": "Hand-drawn strategy battles, plays in your browser"
   }
 }

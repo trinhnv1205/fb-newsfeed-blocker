@@ -1,7 +1,7 @@
 // FB News Feed Blocker — content script
-// Cơ chế: tìm heading "Feed posts" (screen-reader-only) trong cột giữa của
-// trang chủ, ẩn container chứa nó (container cha cấp 2). Không dựa vào
-// class hashed của Facebook nên sống sót qua các lần FB đổi giao diện.
+// Cơ chế: tìm tiêu đề ẩn của bảng tin trong cột giữa của trang chủ, ẩn khung
+// chứa nó (cha cấp 2). Nhận ra bằng chữ (Anh, Việt) hoặc bằng việc khung đó có
+// bài viết (mọi ngôn ngữ). Không dựa vào class băm của Facebook.
 // Fallback: ẩn từng [role="article"] khi chưa thấy heading.
 "use strict";
 
@@ -45,55 +45,65 @@ function cleanText(t) {
   return (t || "").replace(/[\u200b-\u200d\ufeff]/g, "").trim();
 }
 
-function findHeading(re) {
-  return [...document.querySelectorAll("h1, h2, h3")].find((h) =>
-    re.test(cleanText(h.innerText))
-  );
+// Bài viết trên trang chủ: chỉ dựa vào thuộc tính, không dựa vào chữ, nên đúng với mọi ngôn ngữ
+const POST_SELECTOR =
+  '[role="article"], [aria-posinset], [data-virtualized], [data-pagelet^="FeedUnit"]';
+
+function mainColumn() {
+  return document.querySelector('[role="main"]');
 }
 
 function feedContainer() {
-  const h = findHeading(FEED_HEADING_RE);
-  if (!h) return null;
-  const box = h.parentElement && h.parentElement.parentElement;
-  const main = document.querySelector('[role="main"]');
-  if (box && main && box !== main && main.contains(box)) return box;
+  const main = mainColumn();
+  if (!main) return null;
+  const boxOf = (h) => {
+    const box = h.parentElement && h.parentElement.parentElement;
+    return box && box !== main && main.contains(box) ? box : null;
+  };
+  const headings = [...main.querySelectorAll("h1, h2, h3")];
+  const named = headings.find((h) => FEED_HEADING_RE.test(cleanText(h.textContent)));
+  if (named && boxOf(named)) return boxOf(named);
+  // Ngôn ngữ khác: tiêu đề nào có khung chứa bài viết mà không chứa Stories thì đó là bảng tin
+  for (const h of headings) {
+    if (h.closest(POST_SELECTOR)) continue; // tiêu đề nằm trong một bài viết
+    const box = boxOf(h);
+    if (box && box.querySelector(POST_SELECTOR) && !box.querySelector(STORY_LINK)) return box;
+  }
   return null;
 }
 
+const STORY_LINK = 'a[href*="/stories/create"]';
+
 function storiesContainer() {
-  const h = findHeading(STORIES_HEADING_RE);
-  if (!h) return null;
-  let el = h;
-  let found = null;
-  for (let i = 0; i < 4; i++) {
-    el = el.parentElement;
-    if (!el) break;
-    if (
-      el.innerText &&
-      el.innerText.includes("Create story") &&
-      el.querySelectorAll('[role="article"]').length === 0
-    ) {
-      found = el;
-    }
+  const main = mainColumn();
+  let el = main && main.querySelector(STORY_LINK);
+  if (!el) return null;
+  // Leo lên tới khối lớn nhất vẫn chưa dính bài viết hay tiêu đề của khối khác
+  while (el.parentElement && el.parentElement !== main) {
+    const up = el.parentElement;
+    const otherHeading = [...up.querySelectorAll("h2, h3")].some(
+      (h) => !el.contains(h) && !STORIES_HEADING_RE.test(cleanText(h.textContent))
+    );
+    if (otherHeading || up.querySelector(POST_SELECTOR)) return el;
+    el = up;
   }
-  // Chỉ chấp nhận nếu nằm trong cột giữa, không phải cả trang
-  const main = document.querySelector('[role="main"]');
-  if (found && main && main.contains(found) && found !== main) return found;
-  return null;
+  return null; // chưa phân biệt được với cả cột: đợi trang dựng xong
 }
 
 function sponsoredContainer() {
   const rail = document.querySelector('[role="complementary"]');
   if (!rail) return null;
-  const h = [...rail.querySelectorAll("h2, h3")].find((x) =>
-    SPONSORED_HEADING_RE.test(cleanText(x.innerText))
+  // Link quảng cáo luôn có rel="nofollow". Khối nhỏ nhất chứa nó và một tiêu đề là khối quảng cáo;
+  // danh bạ, sinh nhật ở cùng cột không bị đụng tới.
+  const ad = rail.querySelector('a[rel~="nofollow"]');
+  const named = [...rail.querySelectorAll("h2, h3")].find((x) =>
+    SPONSORED_HEADING_RE.test(cleanText(x.textContent))
   );
-  if (!h) return null;
-  // Climb lên block con trực tiếp của rail chứa heading — đó là cả khối ads,
-  // các block khác trong rail (liên hệ, gợi ý...) không bị đụng tới
-  let el = h;
-  while (el.parentElement && el.parentElement !== rail) el = el.parentElement;
-  if (el && el !== rail && rail.contains(el)) return el;
+  let el = ad || named;
+  while (el && el !== rail) {
+    if (el.querySelector("h2, h3") && el.querySelector("a")) return el;
+    el = el.parentElement;
+  }
   return null;
 }
 
@@ -130,8 +140,7 @@ function ensureNotice(anchorEl) {
     const quotes = localizedQuotes();
     const daySeed = Math.floor(Date.now() / 86400000) % quotes.length;
     const icon = document.createElement("div");
-    icon.className = "fb-blocker-icon";
-    icon.textContent = "🌿";
+    icon.className = "fb-blocker-icon"; // hình nằm trong content.css
     const heading = document.createElement("h2");
     heading.textContent = t("noticeTitle", "News Feed blocked");
     const quote = document.createElement("p");
@@ -188,6 +197,7 @@ chrome.storage.onChanged.addListener((changes, area) => {
   if (area !== "local" || !changes.settings) return;
   settings = { ...DEFAULT_SETTINGS, ...changes.settings.newValue };
   tempShow = false;
+  unhideAll(); // mục vừa tắt phải hiện lại ngay, không đợi tải lại trang
   apply();
 });
 

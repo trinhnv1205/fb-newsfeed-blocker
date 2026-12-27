@@ -43,5 +43,17 @@
   },
   "quote4": {
     "message": "Le silence est d’or. Le fil se repose ; concentrez-vous sur votre travail."
+  },
+  "moreTitle": {
+    "message": "Nos autres créations gratuites"
+  },
+  "promoCat": {
+    "message": "Un petit chat 3D qui vit dans votre navigateur"
+  },
+  "promoFarm": {
+    "message": "Un jeu de ferme dessiné au crayon, dans votre navigateur"
+  },
+  "promoPencil": {
+    "message": "Des batailles de stratégie dessinées à la main, dans votre navigateur"
   }
 }
