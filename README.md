@@ -8,8 +8,8 @@
 
 <p align="center">
   <a href="https://fb-newsfeed-blocker.vercel.app/">Website</a> ·
-  <a href="https://fb-newsfeed-blocker.vercel.app/privacy.html">Privacy Policy</a> ·
-  <a href="https://fb-newsfeed-blocker.vercel.app/terms.html">Terms of Use</a>
+  <a href="https://github.com/trinhnv1205/fb-newsfeed-blocker/blob/main/website/privacy.html">Privacy Policy</a> ·
+  <a href="https://github.com/trinhnv1205/fb-newsfeed-blocker/blob/main/website/terms.html">Terms of Use</a>
 </p>
 
 Block the Facebook News Feed so you can use Facebook without endless scrolling. FB News Feed Blocker hides the News Feed on facebook.com so you can check messages, notifications, groups and pages without sponsored posts and algorithmic distractions. Instead of the feed you get a calm notice — with a one-click **“Show feed this time”** button for when you really need it.
@@ -61,7 +61,7 @@ The manifest includes `browser_specific_settings.gecko`, so the same folder can 
 - No background service, no remote code.
 - Declares `data_collection_permissions: required ["none"]` (Chrome + Firefox).
 
-Full policy: <https://fb-newsfeed-blocker.vercel.app/privacy.html>
+Full policy: <https://github.com/trinhnv1205/fb-newsfeed-blocker/blob/main/website/privacy.html>
 
 ## Permissions
 
@@ -89,7 +89,7 @@ There is **no build step**: the extension zip is created directly from these sou
 
 ## Website
 
-<https://fb-newsfeed-blocker.vercel.app/> — landing page, screenshots, [Privacy Policy](https://fb-newsfeed-blocker.vercel.app/privacy.html) and [Terms of Use](https://fb-newsfeed-blocker.vercel.app/terms.html). Source is in [`website/`](website/).
+<https://fb-newsfeed-blocker.vercel.app/> — landing page, screenshots, [Privacy Policy](https://github.com/trinhnv1205/fb-newsfeed-blocker/blob/main/website/privacy.html) and [Terms of Use](https://github.com/trinhnv1205/fb-newsfeed-blocker/blob/main/website/terms.html). Source is in [`website/`](website/).
 
 ## Disclaimer
 
